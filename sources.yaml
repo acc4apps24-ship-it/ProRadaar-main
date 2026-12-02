@@ -54,12 +54,6 @@ sources:
     priority: 6
     tags: [workflow, automation, collaboration]
 
-  - name: Zapier Blog
-    url: https://zapier.com/blog/feeds/latest/
-    group: company_changelogs
-    priority: 6
-    tags: [automation, integrations, workflow]
-
   - name: ClickUp Changelog
     url: https://feedback.clickup.com/api/changelog/feed.rss
     group: company_changelogs
@@ -126,12 +120,6 @@ sources:
     group: pm_saas
     priority: 8
     tags: [product_management, strategy, leadership]
-
-  - name: Intercom Blog
-    url: https://www.intercom.com/blog/feed/
-    group: pm_saas
-    priority: 7
-    tags: [support, onboarding, activation, ai]
 
   - name: ChartMogul Blog
     url: https://chartmogul.com/blog/feed.xml
